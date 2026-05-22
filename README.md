@@ -52,7 +52,3 @@ npx expo start
 ```
 
 Scannez le QR code avec l'application **Expo Go** sur votre smartphone.
-
-## Auteur
-
-Projet réalisé dans le cadre du TP React Native — Université Abdelmalek Essaâdi, Tanger.
